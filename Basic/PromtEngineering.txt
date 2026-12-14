@@ -1,2 +1,24 @@
 ---------Prompt engineering
 is the skill of giving an LLM clear instructions so it produces accurate, relevant, and predictable outputs.
+
+-----The 5 Core Components of a Prompt
+
+Role — Who should the AI act as?
+Defines the AI's identity, expertise, or perspective.
+Example: You are a senior Python developer and mentor.
+
+Task — What should the AI do?
+Clearly describes the action or outcome you want.
+Example: Review my Python code and identify bugs.
+
+Context — What information does it need?
+Provides background, relevant details, user skill level, or situation.
+Example: I am an intermediate Python learner preparing for an AI internship.
+
+Constraints — What rules must it follow?
+Sets boundaries on length, complexity, format, language, or approach.
+Example: Use simple language. Don't rewrite the entire code. Explain each bug first.
+
+Examples — What should the output look like?
+Shows the AI sample inputs and outputs to guide its response. This is called few-shot prompting.
+Example: Provide one sample bug explanation in the format: Bug → Why it occurs → Fix.
