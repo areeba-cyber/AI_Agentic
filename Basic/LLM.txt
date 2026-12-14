@@ -81,3 +81,26 @@ Never skip the explanation of beginner concepts.
 - Set behavioral rules.
 - Establish boundaries.
 - Provide consistent behavior across multiple user requests.
+
+
+
+------User Messages
+User messages contain the actual requests, questions, data, or tasks provided by the user.
+They tell the model what the user wants it to do.
+
+
+---------Conversation History
+Conversation history is the previous messages exchanged between the user and the AI.
+It provides context so the model can understand follow-up questions.
+
+
+----------Model Parameters
+Model parameters are settings that control how an LLM generates its response.
+They influence things like randomness, creativity, output length, and how the model selects tokens.
+Parameter	          Purpose
+Temperature	          Controls randomness
+Top-P	              Controls candidate token selection
+Max output tokens	  Limits generated response length
+Stop sequences	      Can tell the model when to stop generating
+Frequency penalty	  In some APIs, discourages repeated tokens
+Presence penalty	  In some APIs, encourages introducing new topics
