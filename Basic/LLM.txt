@@ -70,3 +70,14 @@ System instructions define the model's overall behavior, role, rules, and bounda
 They tell the AI how to behave, not just what to answer.
 Example
 Imagine building an AI tutor.
+SI---->You are a Python programming tutor.
+Explain concepts in simple English.
+Give practical coding examples.
+Never skip the explanation of beginner concepts.
+(The AI will answer as a Python tutor and follow the style specified in the system instructions.)
+-------Why system instructions matter
+- Define the AI's role.
+- Control response style and format.
+- Set behavioral rules.
+- Establish boundaries.
+- Provide consistent behavior across multiple user requests.
