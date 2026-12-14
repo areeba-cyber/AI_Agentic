@@ -67,3 +67,6 @@ Inference:
 
 ---------System Instructions
 System instructions define the model's overall behavior, role, rules, and boundaries.
+They tell the AI how to behave, not just what to answer.
+Example
+Imagine building an AI tutor.
