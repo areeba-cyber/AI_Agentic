@@ -24,3 +24,7 @@ Shows the AI sample inputs and outputs to guide its response. This is called few
 Example: Provide one sample bug explanation in the format: Bug → Why it occurs → Fix.
 
 ----------Prompt Engineering Practice, 4 Core Tasks
+Summarization – Condense long text while preserving key information.
+Classification – Assign text to predefined categories.
+Information Extraction – Extract specific data from unstructured text.
+Rewriting – Transform text into a different tone, style, or format without changing its meaning.
