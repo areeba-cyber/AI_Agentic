@@ -22,3 +22,5 @@ Example: Use simple language. Don't rewrite the entire code. Explain each bug fi
 Examples — What should the output look like?
 Shows the AI sample inputs and outputs to guide its response. This is called few-shot prompting.
 Example: Provide one sample bug explanation in the format: Bug → Why it occurs → Fix.
+
+----------Prompt Engineering Practice, 4 Core Tasks
