@@ -31,3 +31,5 @@ Rewriting – Transform text into a different tone, style, or format without cha
 
 
 ---------Compare 3 prompt versions against the same 5–10 test inputs.
+This is a practical Prompt Engineering experiment. Your goal is to understand how changing a prompt affects an LLM's accuracy, consistency, and output quality.
+----Prompt A — Basic prompt
