@@ -14,3 +14,28 @@ The model returns information as ordinary text without following a predefined da
 - No fixed data structure.
 - Difficult to extract specific information automatically.
 - Useful for conversations, explanations and summaries.
+
+
+-----2. Structured responses
+A structured response is an AI response that follows a predefined format or schema.
+Common formats include:
+- JSON
+- XML
+- YAML
+- Defined schemas with specific fields and data types.
+-----example
+{
+  "name": "Python",
+  "type": "Programming Language",
+  "uses": [
+    "Artificial Intelligence",
+    "Automation",
+    "Web Development"
+  ]
+}
+------Characteristics:
+- Follows a predefined format.
+- Has clearly defined fields.
+- Easier for programs to read.
+- Useful for APIs and automation.
+- Can be validated against a schema.
