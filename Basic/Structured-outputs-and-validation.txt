@@ -39,3 +39,11 @@ Common formats include:
 - Easier for programs to read.
 - Useful for APIs and automation.
 - Can be validated against a schema.
+
+--------IMPORTANT TOPICS TO LEARN 
+JSON: A format for representing structured data.
+JSON parsing: Converting JSON strings into Python objects.
+JSON serialization: Converting Python objects into JSON strings.
+Schema: Rules defining the expected structure of data.
+Structured Outputs: Making an LLM return responses that conform to a specified schema.
+Validation: Checking whether the response follows the expected structure.
